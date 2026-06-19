@@ -1,0 +1,10 @@
+[package]
+name = "audio-activity-detector"
+version = "0.1.0"
+edition = "2021"
+description = "Lightweight audio activity detection for all sound types (not just speech)"
+
+[dependencies]
+
+[dev-dependencies]
+hound = "3.5"
